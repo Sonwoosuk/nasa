@@ -1,0 +1,81 @@
+.news {
+  position: relative;
+  z-index: 1;
+  padding: 140px 0;
+  background: linear-gradient(180deg, transparent, rgba(11, 61, 145, 0.08) 50%, transparent);
+}
+
+.news__list {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.news__item {
+  display: grid;
+  grid-template-columns: 100px 120px 1fr 30px;
+  align-items: center;
+  gap: 24px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: padding-left 0.3s ease, border-color 0.3s ease;
+}
+
+.news__item:hover {
+  padding-left: 12px;
+  border-color: rgba(252, 61, 33, 0.5);
+}
+
+.news__date {
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: var(--nasa-grey);
+}
+
+.news__category {
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--nasa-red);
+  border: 1px solid rgba(252, 61, 33, 0.4);
+  border-radius: 999px;
+  padding: 5px 12px;
+  width: fit-content;
+}
+
+.news__body h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.news__body p {
+  font-size: 14px;
+  color: var(--nasa-grey);
+  line-height: 1.5;
+}
+
+.news__arrow {
+  font-size: 20px;
+  color: var(--nasa-white);
+  justify-self: end;
+  transition: transform 0.3s ease;
+}
+
+.news__item:hover .news__arrow {
+  transform: translateX(6px);
+  color: var(--nasa-red);
+}
+
+@media (max-width: 760px) {
+  .news__item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .news__arrow {
+    display: none;
+  }
+}

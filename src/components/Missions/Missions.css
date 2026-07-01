@@ -1,0 +1,70 @@
+.missions {
+  position: relative;
+  z-index: 1;
+  padding: 140px 0;
+}
+
+.missions__grid {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.mission-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.mission-card:hover {
+  border-color: rgba(252, 61, 33, 0.5);
+}
+
+.mission-card__thumb {
+  height: 160px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+}
+
+.mission-card__tag {
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  background: rgba(5, 6, 8, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+}
+
+.mission-card h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+  padding: 20px 20px 8px;
+}
+
+.mission-card p {
+  padding: 0 20px 24px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--nasa-grey);
+}
+
+@media (max-width: 1080px) {
+  .missions__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .missions__grid {
+    grid-template-columns: 1fr;
+  }
+}
